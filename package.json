@@ -1,0 +1,23 @@
+{
+  "name": "laboration-1",
+  "version": "1.0.0",
+  "description": "1dv610 - laboration 1 - keep coding!",
+  "keywords": [
+    "lnu",
+    "1dv610",
+    "laboration-1",
+    "javascript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/raynizm/laboration-1.git"
+  },
+  "license": "MIT",
+  "author": "Tyson La",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
