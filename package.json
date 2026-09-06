@@ -19,5 +19,9 @@
   "scripts": {
     "start": "node src/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "figlet": "^1.11.4",
+    "gradient-string": "^3.0.0"
   }
 }
